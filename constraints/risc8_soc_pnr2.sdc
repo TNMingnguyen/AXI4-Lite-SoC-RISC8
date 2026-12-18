@@ -1,12 +1,12 @@
 # =============================================================================
-# risc8_soc.sdc - timing constraints for risc8_soc_top (P5)
+# risc8_soc_pnr2.sdc - timing constraints for risc8_soc_top (P5)
 # -----------------------------------------------------------------------------
-# Used by: LibreLane (PNR_SDC_FILE, SIGNOFF_SDC_FILE) and scripts/sta.tcl
+# Used by: LibreLane (PNR_SDC_FILE) only; signoff uses risc8_soc.sdc
 # The same rules as P4, at 100 MHz (P4's 100 MHz option); the pin list is longer.
 # Units: ns, pF (from the Sky130 liberty files)
 # =============================================================================
 
-# 1. Clock: 100 MHz -> period 10 ns, 50% duty cycle
+# 1. Clock: 6 ns for place and route (tighter than the 10 ns signoff clock, for extra margin)
 create_clock -name clk -period 6.0 [get_ports clk]
 
 # 2. Clock quality: jitter/skew margin and edge rate

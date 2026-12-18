@@ -4,7 +4,7 @@
 # -----------------------------------------------------------------------------
 # Run INSIDE the LibreLane container, from the project folder:
 #     librelane --dockerized
-#     cd ~/p5-risc8-axi-soc
+#     cd <this repo folder>
 #     bash scripts/run_synth.sh
 #
 # Outputs:
@@ -37,7 +37,7 @@ $YOSYS -l reports/synth.log -p "
 
      # 2. generic synthesis (flatten = one netlist for the whole chip)
      #    -nofsm keeps the FSM state encoding exactly as written in the RTL,
-     #    so every register in the netlist matches the RTL for LEC (Part N)
+     #    so every register in the netlist matches the RTL for LEC (scripts/run_lec.sh)
      synth -top risc8_soc_top -flatten -nofsm
 
      # 3. map flip-flops to Sky130 flip-flop cells

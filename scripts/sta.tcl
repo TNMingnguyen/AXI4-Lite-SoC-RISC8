@@ -4,7 +4,7 @@
 # Reads the synthesized netlist + Sky130 timing library + SDC, then reports
 # setup (max) and hold (min) timing. Run with scripts/run_sta.sh.
 # Wires are not placed yet, so this is an estimate; the real (post-layout)
-# STA at all corners is done by LibreLane (Parts O and P).
+# STA at all corners is done by LibreLane after layout.
 # =============================================================================
 
 read_liberty $::env(LIB)
