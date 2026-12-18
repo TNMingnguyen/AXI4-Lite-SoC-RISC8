@@ -1,0 +1,2 @@
+gtkwave::addSignalsFromList [list {tb_soc.clk} {tb_soc.dut.awaddr[31:0]} {tb_soc.dut.awvalid} {tb_soc.dut.awready} {tb_soc.dut.wdata[31:0]} {tb_soc.dut.wstrb[3:0]} {tb_soc.dut.wvalid} {tb_soc.dut.wready} {tb_soc.dut.bvalid} {tb_soc.dut.bready} {tb_soc.dut.bresp[1:0]} {tb_soc.dut.araddr[31:0]} {tb_soc.dut.arvalid} {tb_soc.dut.arready} {tb_soc.dut.rvalid} {tb_soc.dut.rready} {tb_soc.dut.rdata[31:0]} {tb_soc.dut.rresp[1:0]}]
+gtkwave::setZoomRangeTimes 21900ns 22300ns
